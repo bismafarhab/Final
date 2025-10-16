@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CALCULATOR</title>
+  <link rel="stylesheet" href="style/cal.css" />
+</head>
+<body>
+<div id="header">
+<div class="navbar">
+<ul>
+<a href="../index.html"><li>HOME</a></li>
+<a href="about.html"><li>ABOUT</a></li>
+<a href="story.html"><li>STORIES</a></li>
+<a href="recipe.html"><li>RECIPES</a></li>
+<a href="memory/mg.html"><li>GAMES</a></li>
+<a href="calculator.html"><li>CALCULATOR</a></li>
+</ul></div>
+</div>
+<center><div class="calculator">
+<div class="display" id="display">0</div>
+<div class="buttons">
+      <button class="btn" onclick="clearDisplay()">C</button>
+      <button class="btn" onclick="deleteLast()">⌫</button>
+      <button class="btn" onclick="appendOperator('%')">%</button>
+      <button class="btn operator" onclick="appendOperator('/')">÷</button>
+
+      <button class="btn" onclick="appendNumber('7')">7</button>
+      <button class="btn" onclick="appendNumber('8')">8</button>
+      <button class="btn" onclick="appendNumber('9')">9</button>
+      <button class="btn operator" onclick="appendOperator('*')">×</button>
+
+      <button class="btn" onclick="appendNumber('4')">4</button>
+      <button class="btn" onclick="appendNumber('5')">5</button>
+      <button class="btn" onclick="appendNumber('6')">6</button>
+      <button class="btn operator" onclick="appendOperator('-')">−</button>
+
+      <button class="btn" onclick="appendNumber('1')">1</button>
+      <button class="btn" onclick="appendNumber('2')">2</button>
+      <button class="btn" onclick="appendNumber('3')">3</button>
+      <button class="btn operator" onclick="appendOperator('+')">+</button>
+
+      <button class="btn zero" onclick="appendNumber('0')">0</button>
+      <button class="btn" onclick="appendNumber('.')">.</button>
+      <button class="btn equals" onclick="calculate()">=</button>
+    </div>
+  </div></center>
+  <script src="javascript/cal.js"></script>
+</body>
+</html>

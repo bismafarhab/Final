@@ -1,0 +1,36 @@
+body{background-color:#0d6efd;}
+.logo{font-size:40px;font-family:sans-serif;}
+a{color:red;text-decoration:none;}
+a:hover{text-decoration:underline;font-size:35px;}
+.nav{background-color:#e9ebf4;width:100%;text-align:center;height:80px;padding:10px;}
+ul{color:black;}
+li{display:inline;margin:20px;font-size:30px;color:black;font-family:sans-serif;}
+button{background-color:silver;width:200px;height:70px;font-size:20px;font-style:italic;font-family:fantasy;letter-spacing:0.1em;color:black;margin:10px;border:5px solid black;border-radius:10px;}
+button:hover{background-color:white;color:grey;}
+#section{display:flex;overflow:hidden;width:100%;max-width:100vw;}
+.slider-track{display:flex;width:calc(300px*20);animation:scroll 40s linear infinite;}
+.b1,.b2,.b3,.b4,.b5,.b6,.b7,.b8,.b9,.b10{background-color:black;color:white;margin:30px;border:5px solid black;border-radius:10px;box-shadow:10px 10px 10px 10px #262626;font-size:30px;text-align:center;}
+@keyframes scroll{0%{transform:translateX(0%);}100%{transform:translateX(-50%);}}
+.b1:hover,.b2:hover,.b3:hover,.b4:hover,.b5:hover,.b6:hover,.b7:hover,.b8:hover,.b9:hover,.b10:hover{border:5px solid black;border-radius:10px;box-shadow:10px 10px 10px 10px white;}
+#subsection{display:flex;}
+.c1,.c2,.c3,.c4,.c5,.c6{background-color:black;color:white;margin:50px;border:5px solid black;border-radius:10px;text-align:center;font-size:30px;box-shadow:10px 10px 10px 10px #262626;}
+.c1:hover,.c2:hover,.c3:hover,.c4:hover,.c5:hover,.c6:hover{border:5px solid black;border-radius:10px;box-shadow:10px 10px 10px 10px white;width:320px;}
+#main{display:flex;margin:50px;padding:20px;}
+#herosection{display:flex;text-align:center;}
+#sec{text-align:center;}
+#footer{background-color:#262626;color:white;display:flex;font-size:20px;}
+.f1,.f2,.f3{padding:50px;}
+h2{font-size:30px;color:red}
+P{color:white;}
+p2{font-size:100px;text-align:center;color:#0d6efd;}
+
+
+
+
+@media (max-width:1000px){
+#main{display:inline;text-align:center;}
+#subsection{display:inline;}
+#herosection{display:inline;;text-align:center;}
+#footer{display:inline;}
+
+.f1,.f2,.f3{background-color:#262626;}}

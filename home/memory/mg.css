@@ -1,0 +1,58 @@
+a{color:rgb(13 110 253);text-decoration:none;}
+a:hover{text-decoration:underline;font-size:35px;}
+.navbar{background-color:#e9ebf4;width:100%;text-align:center;height:80px;padding:10px;}
+ul{color:black;}
+li{display:inline;margin:20px;font-size:30px;color:black;font-family:sans-serif;}
+button{background-color:silver;width:200px;height:70px;font-size:20px;font-style:italic;font-family:fantasy;letter-spacing:0.1em;color:black;margin:10px;border:5px solid black;border-radius:10px;}
+button:hover{background-color:white;color:grey;}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+background-color:#e5f03c;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(8, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  background-image:url(mg.jpg);background-size:cover;background-position:center;
+  position: relative;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.5s;
+}
+
+.card.flip {
+  transform: rotateY(180deg);
+}
+
+.card .front,
+.card .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+border:5px solid black;
+  border-radius: 8px;
+}
+
+.card .front {
+  background-imagr:url(mg.jpg);
+background-size:cover;background-position:center;
+}
+
+.card .back {
+  transform: rotateY(180deg);
+  background-size: cover;
+  background-position: center;
+}
+
+

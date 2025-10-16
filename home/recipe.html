@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RECIPES</title>
+  <style>
+a{color:rgb(13 110 253);text-decoration:none;}
+a:hover{text-decoration:underline;font-size:35px;}
+.navbar{background-color:#e9ebf4;width:100%;text-align:center;height:80px;padding:10px;}
+ul{color:black;}
+li{display:inline;margin:20px;font-size:30px;color:black;font-family:sans-serif;}
+button{background-color:silver;width:200px;height:70px;font-size:20px;font-style:italic;font-family:fantasy;letter-spacing:0.1em;color:black;margin:10px;border:5px solid black;border-radius:10px;}
+button:hover{background-color:white;color:grey;}
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fffaf2;
+      color: #333;
+     
+      
+      
+    }
+
+    h1 {
+      text-align: center;
+      color: #d35400;
+      margin-bottom: 40px;
+    }
+
+    .recipe-card {
+      margin-bottom: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid #f6b26b;
+      background: #fff8f0;
+    }
+
+    .recipe-header {
+      background-color: #f9c79d;
+      padding: 15px 20px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .recipe-header:hover {
+      background-color: #f5a96c;
+    }
+
+    .recipe-content {
+      display: none;
+      padding: 20px;
+      background-color: #fff;
+    }
+
+    .recipe-content p {
+      margin: 8px 0;
+    }
+
+    .recipe-content ul {
+      margin: 10px 0;
+      padding-left: 20px;
+    }
+
+    .recipe-content ul li {
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+<div id="header">
+<div class="navbar">
+<ul>
+<a href="../index.html"><li>HOME</a></li>
+<a href="about.html"><li>ABOUT</a></li>
+<a href="story.html"><li>STORIES</a></li>
+<a href="recipe.html"><li>RECIPES</a></li>
+<a href="memory/mg.html"><li>GAMES</a></li>
+<a href="calculator.html"><li>CALCULATOR</a></li>
+</ul></div>
+</div>
+
+
+  <h1>🍽️ 10 Simple Recipes</h1>
+
+  <div id="recipe-container"></div>
+
+  <script>
+    const recipes = [
+      {
+        name: "1. Spaghetti",
+        ingredients: [
+          "200g spaghetti",
+          "4 garlic cloves (sliced)",
+          "1/4 cup olive oil",
+          "Red chili flakes",
+          "Salt and parsley"
+        ],
+        steps: [
+          "Cook spaghetti and drain.",
+          "Heat olive oil, sauté garlic and chili flakes.",
+          "Mix pasta into the pan. Add parsley. Serve hot."
+        ]
+      },
+      {
+        name: "2. Classic Pancakes",
+        ingredients: [
+          "1 cup flour",
+          "1 egg",
+          "1 cup milk",
+          "2 tbsp sugar",
+          "1 tsp baking powder"
+        ],
+        steps: [
+          "Mix all ingredients into a smooth batter.",
+          "Pour onto hot greased pan and cook until golden.",
+          "Flip and cook other side. Serve with syrup."
+        ]
+      },
+      {
+        name: "3. Tomato Basil Soup",
+        ingredients: [
+          "6 ripe tomatoes",
+          "1 onion, chopped",
+          "2 cloves garlic",
+          "1/4 cup fresh basil",
+          "Salt, pepper, olive oil"
+        ],
+        steps: [
+          "Sauté onion and garlic in olive oil.",
+          "Add chopped tomatoes and cook 10 mins.",
+          "Blend, add basil, and simmer 5 mins. Serve warm."
+        ]
+      },
+      {
+        name: "4. Veggie Fried Rice",
+        ingredients: [
+          "2 cups cooked rice",
+          "Mixed veggies (carrot, peas, corn)",
+          "2 tbsp soy sauce",
+          "1 tsp sesame oil",
+          "Green onions"
+        ],
+        steps: [
+          "Sauté veggies in oil until tender.",
+          "Add rice and soy sauce. Mix well.",
+          "Add sesame oil and chopped green onions. Serve hot."
+        ]
+      },
+      {
+        name: "5. Grilled Cheese Sandwich",
+        ingredients: [
+          "2 slices of bread",
+          "Butter",
+          "Cheddar cheese slices"
+        ],
+        steps: [
+          "Butter one side of each bread slice.",
+          "Place cheese between slices, buttered side out.",
+          "Grill on pan until golden brown. Flip and repeat."
+        ]
+      },
+      {
+        name: "6. Masala Omelette",
+        ingredients: [
+          "2 eggs",
+          "Chopped onion, chili, coriander",
+          "Salt, turmeric, pepper"
+        ],
+        steps: [
+          "Beat eggs with spices and veggies.",
+          "Cook in a pan until both sides are golden.",
+          "Serve with toast or roti."
+        ]
+      },
+      {
+        name: "7. Fruit Yogurt Bowl",
+        ingredients: [
+          "1 cup yogurt",
+          "Chopped seasonal fruits",
+          "Honey",
+          "Granola or seeds"
+        ],
+        steps: [
+          "Scoop yogurt into a bowl.",
+          "Top with fruits, granola, and drizzle honey.",
+          "Chill or serve immediately."
+        ]
+      },
+      {
+        name: "8. Garlic Butter Mushrooms",
+        ingredients: [
+          "2 cups mushrooms",
+          "3 garlic cloves (minced)",
+          "2 tbsp butter",
+          "Salt, pepper, parsley"
+        ],
+        steps: [
+          "Melt butter and cook garlic.",
+          "Add mushrooms, sauté until brown.",
+          "Season and top with parsley. Serve warm."
+        ]
+      },
+      {
+        name: "9. Banana Smoothie",
+        ingredients: [
+          "1 ripe banana",
+          "1 cup milk (or almond milk)",
+          "1 tsp honey",
+          "Ice cubes"
+        ],
+        steps: [
+          "Blend all ingredients until smooth.",
+          "Pour into glass and serve chilled."
+        ]
+      },
+      {
+        name: "10. Peanut Butter Toast",
+        ingredients: [
+          "2 slices bread",
+          "Peanut butter",
+          "Sliced banana or honey"
+        ],
+        steps: [
+          "Toast bread slices.",
+          "Spread peanut butter and top with banana or honey.",
+          "Enjoy as a quick snack!"
+        ]
+      }
+    ];
+
+    const container = document.getElementById("recipe-container");
+
+    recipes.forEach((recipe, index) => {
+      const card = document.createElement("div");
+      card.className = "recipe-card";
+
+      const header = document.createElement("div");
+      header.className = "recipe-header";
+      header.textContent = recipe.name;
+      header.onclick = () => {
+        const content = document.getElementById(`recipe-${index}`);
+        content.style.display = content.style.display === "block" ? "none" : "block";
+      };
+
+      const content = document.createElement("div");
+      content.className = "recipe-content";
+      content.id = `recipe-${index}`;
+
+      const ingHeader = document.createElement("p");
+      ingHeader.innerHTML = "<strong>Ingredients:</strong>";
+      const ingList = document.createElement("ul");
+      recipe.ingredients.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        ingList.appendChild(li);
+      });
+
+      const stepHeader = document.createElement("p");
+      stepHeader.innerHTML = "<strong>Steps:</strong>";
+      const stepList = document.createElement("ul");
+      recipe.steps.forEach(step => {
+        const li = document.createElement("li");
+        li.textContent = step;
+        stepList.appendChild(li);
+      });
+
+      content.appendChild(ingHeader);
+      content.appendChild(ingList);
+      content.appendChild(stepHeader);
+      content.appendChild(stepList);
+
+      card.appendChild(header);
+      card.appendChild(content);
+      container.appendChild(card);
+    });
+  </script>
+</body>
+</html>
+
